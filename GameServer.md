@@ -18,4 +18,4 @@ Para que os dois jogos ficassem sincronizados, fez-se com que a posição das na
 O servidor foi desenvolvido usando Threads, de modo que mais de um par de jogadores podem se comunicar e jogar um contra o outro. Foi subdividido em duas classes:  
 
 GameServer.java: Contém método main e é responsável por iniciar uma nova thread.  
-Game.java: Implementa Runnable e contém método run() que envia e recebe mensagens para o cliente.
+Game.java: Implementa Runnable e contém método run() que envia e recebe mensagens do cliente.
